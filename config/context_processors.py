@@ -133,10 +133,11 @@ def ptvti_public_context(request):
             'short_name': 'PTVTI',
             'motto': 'With God at the Centre, we serve, train and transform',
             'tagline': 'Learn. Innovate. Build Your Future.',
-            'phone': '+254 700 000 000',
+            'phone': '+254 111380756',
             'email': 'info@palazzolotechnical.co.ke',
             'admissions_email': 'admissions@palazzolotechnical.co.ke',
-            'address': 'Off Kihara-Gachie-Karura Road, Kiambu County, Kenya',
+            'address': 'Palazzolo Centre, Gachie, Kiambu',
+            'open_hours': 'Mon - Fri: 8AM - 5PM',
             'postal_address': 'P.O. Box 1234 - 00200 Nairobi, Kenya',
             'accreditation': 'Accredited by TVETA Kenya | Affiliated with NITA & UNESCO',
             'location': {
@@ -145,7 +146,13 @@ def ptvti_public_context(request):
                 'google_maps_url': 'https://www.google.com/maps?q=-1.223992,36.7720694&z=17&output=embed',
                 'directions_url': 'https://www.google.com/maps/dir/?api=1&destination=-1.223992%2C36.7720694',
             },
-            'physical_location': 'Gachie, Kiambu County, Kenya',
+            'physical_location': 'Palazzolo Centre, Gachie, Kiambu',
+            'social': {
+                'facebook': 'https://www.facebook.com/palazzolotechnical',
+                'instagram': 'https://www.instagram.com/palazzolotech',
+                'whatsapp': 'https://wa.me/254111380756',
+                'youtube': 'https://www.youtube.com/@St.LouisPalazzoloTV/',
+            },
         },
         'ptvti_verified_stats': [
             {'value': 250, 'prefix': '', 'suffix': '+', 'label': 'Enrolled Students', 'icon': 'fas fa-user-graduate'},

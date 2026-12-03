@@ -113,8 +113,8 @@ class Command(BaseCommand):
             defaults={
                 'message': 'Applications are ongoing for artisan, certificate and diploma courses across all departments. Limited workshop spaces available.',
                 'link': '/admissions/apply/',
-                'phone': '+254 700 000 000',
-                'email': 'admissions@palazzolotechnical.co.ke',
+                'phone': '+254 111380756',
+                'email': 'info@palazzolotechnical.co.ke',
                 'is_active': True,
                 'order': 1,
             }
